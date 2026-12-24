@@ -1,6 +1,6 @@
 cask "cleaner" do
-  version "2.0.0"
-  sha256 "b1a8de13d6c813643b35223fb1a8159f12f550310a35a144d26e6a534ef9e42c"
+  version "2.1.0"
+  sha256 "23f2af74c3628820b714358b7ab90c49856aaa0e91c3ab085a9a8287fab8f196"
 
   url "https://github.com/mehedee/Cleaner/releases/download/v#{version}/Cleaner-#{version}.dmg"
   name "Cleaner"
@@ -12,6 +12,7 @@ cask "cleaner" do
     strategy :github_latest
   end
 
+  auto_updates true
   depends_on macos: :sonoma
 
   app "Cleaner.app"
