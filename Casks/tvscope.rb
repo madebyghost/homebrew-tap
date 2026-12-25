@@ -1,6 +1,6 @@
 cask "tvscope" do
-  version "0.4.0"
-  sha256 "5dc84892c4d68c24a9add8a3edea01fd98f0c26c9291a78413a5ae365e0b5ebc"
+  version "0.5.0"
+  sha256 "80b6383ce0af329c257c6213e18c3e0a33a47ce850edafedc1ad4831569a0552"
 
   url "https://github.com/mehedee/TVScope/releases/download/v#{version}/TVScope-#{version}.dmg"
   name "TVScope"
