@@ -1,6 +1,6 @@
 cask "cleaner" do
-  version "2.1.0"
-  sha256 "23f2af74c3628820b714358b7ab90c49856aaa0e91c3ab085a9a8287fab8f196"
+  version "2.2.0"
+  sha256 "3e8a27d82f2ec6c9c8b33c08b757acb3f8517ea2df332f694047e6fcebf22cc2"
 
   url "https://github.com/mehedee/Cleaner/releases/download/v#{version}/Cleaner-#{version}.dmg"
   name "Cleaner"
